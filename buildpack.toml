@@ -19,80 +19,33 @@ optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/watchexec'
-version = '3.11.10'
+version = '3.11.11'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/cpython'
-version = '1.19.2'
+version = '1.20.0'
 
 [[order.group]]
 id = 'paketo-buildpacks/pip'
-version = '0.30.4'
+version = '0.30.5'
 
 [[order.group]]
 id = 'paketo-buildpacks/pipenv'
-version = '1.34.0'
+version = '1.34.1'
 
 [[order.group]]
 id = 'paketo-buildpacks/pipenv-install'
-version = '0.7.54'
-
-[[order.group]]
-id = 'paketo-buildpacks/tini'
-version = '0.5.2'
-optional = true
-
-[[order.group]]
-id = 'paketo-buildpacks/python-start'
-version = '0.18.10'
-
-[[order.group]]
-id = 'paketo-buildpacks/procfile'
-version = '5.15.10'
-optional = true
-
-[[order.group]]
-id = 'paketo-buildpacks/environment-variables'
-version = '4.12.5'
-optional = true
-
-[[order.group]]
-id = 'paketo-buildpacks/image-labels'
-version = '4.14.9'
-optional = true
-
-[[order]]
-[[order.group]]
-id = 'paketo-buildpacks/ca-certificates'
-version = '3.14.8'
-optional = true
-
-[[order.group]]
-id = 'paketo-buildpacks/watchexec'
-version = '3.11.10'
-optional = true
-
-[[order.group]]
-id = 'paketo-buildpacks/cpython'
-version = '1.19.2'
-
-[[order.group]]
-id = 'paketo-buildpacks/pip'
-version = '0.30.4'
-
-[[order.group]]
-id = 'paketo-buildpacks/pip-install'
 version = '0.7.55'
 
 [[order.group]]
 id = 'paketo-buildpacks/tini'
-version = '0.5.2'
+version = '0.5.3'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/python-start'
-version = '0.18.10'
+version = '0.18.11'
 
 [[order.group]]
 id = 'paketo-buildpacks/procfile'
@@ -117,25 +70,72 @@ optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/watchexec'
-version = '3.11.10'
+version = '3.11.11'
+optional = true
+
+[[order.group]]
+id = 'paketo-buildpacks/cpython'
+version = '1.20.0'
+
+[[order.group]]
+id = 'paketo-buildpacks/pip'
+version = '0.30.5'
+
+[[order.group]]
+id = 'paketo-buildpacks/pip-install'
+version = '0.7.56'
+
+[[order.group]]
+id = 'paketo-buildpacks/tini'
+version = '0.5.3'
+optional = true
+
+[[order.group]]
+id = 'paketo-buildpacks/python-start'
+version = '0.18.11'
+
+[[order.group]]
+id = 'paketo-buildpacks/procfile'
+version = '5.15.10'
+optional = true
+
+[[order.group]]
+id = 'paketo-buildpacks/environment-variables'
+version = '4.12.5'
+optional = true
+
+[[order.group]]
+id = 'paketo-buildpacks/image-labels'
+version = '4.14.9'
+optional = true
+
+[[order]]
+[[order.group]]
+id = 'paketo-buildpacks/ca-certificates'
+version = '3.14.8'
+optional = true
+
+[[order.group]]
+id = 'paketo-buildpacks/watchexec'
+version = '3.11.11'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/miniconda'
-version = '0.11.52'
+version = '0.11.53'
 
 [[order.group]]
 id = 'paketo-buildpacks/conda-env-update'
-version = '0.8.52'
+version = '0.8.53'
 
 [[order.group]]
 id = 'paketo-buildpacks/tini'
-version = '0.5.2'
+version = '0.5.3'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/python-start'
-version = '0.18.10'
+version = '0.18.11'
 
 [[order.group]]
 id = 'paketo-buildpacks/procfile'
@@ -160,28 +160,28 @@ optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/watchexec'
-version = '3.11.10'
+version = '3.11.11'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/cpython'
-version = '1.19.2'
+version = '1.20.0'
 
 [[order.group]]
 id = 'paketo-buildpacks/pip'
-version = '0.30.4'
+version = '0.30.5'
 
 [[order.group]]
 id = 'paketo-buildpacks/poetry'
-version = '0.17.32'
+version = '0.17.33'
 
 [[order.group]]
 id = 'paketo-buildpacks/poetry-install'
-version = '0.6.60'
+version = '0.6.61'
 
 [[order.group]]
 id = 'paketo-buildpacks/poetry-run'
-version = '0.5.54'
+version = '0.5.55'
 
 [[order.group]]
 id = 'paketo-buildpacks/procfile'
@@ -206,33 +206,33 @@ optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/watchexec'
-version = '3.11.10'
+version = '3.11.11'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/cpython'
-version = '1.19.2'
+version = '1.20.0'
 
 [[order.group]]
 id = 'paketo-buildpacks/pip'
-version = '0.30.4'
+version = '0.30.5'
 
 [[order.group]]
 id = 'paketo-buildpacks/poetry'
-version = '0.17.32'
+version = '0.17.33'
 
 [[order.group]]
 id = 'paketo-buildpacks/poetry-install'
-version = '0.6.60'
+version = '0.6.61'
 
 [[order.group]]
 id = 'paketo-buildpacks/tini'
-version = '0.5.2'
+version = '0.5.3'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/python-start'
-version = '0.18.10'
+version = '0.18.11'
 
 [[order.group]]
 id = 'paketo-buildpacks/procfile'
@@ -257,24 +257,24 @@ optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/watchexec'
-version = '3.11.10'
+version = '3.11.11'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/cpython'
-version = '1.19.2'
+version = '1.20.0'
 
 [[order.group]]
 id = 'paketo-buildpacks/python-package-managers-install'
-version = '0.32.0'
+version = '0.33.0'
 
 [[order.group]]
 id = 'paketo-buildpacks/python-package-managers-run'
-version = '0.6.16'
+version = '0.6.17'
 
 [[order.group]]
 id = 'paketo-buildpacks/poetry-run'
-version = '0.5.54'
+version = '0.5.55'
 
 [[order.group]]
 id = 'paketo-buildpacks/procfile'
@@ -299,30 +299,30 @@ optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/watchexec'
-version = '3.11.10'
+version = '3.11.11'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/cpython'
-version = '1.19.2'
+version = '1.20.0'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/python-package-managers-install'
-version = '0.32.0'
+version = '0.33.0'
 
 [[order.group]]
 id = 'paketo-buildpacks/python-package-managers-run'
-version = '0.6.16'
+version = '0.6.17'
 
 [[order.group]]
 id = 'paketo-buildpacks/tini'
-version = '0.5.2'
+version = '0.5.3'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/python-start'
-version = '0.18.10'
+version = '0.18.11'
 
 [[order.group]]
 id = 'paketo-buildpacks/procfile'
@@ -347,21 +347,21 @@ optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/watchexec'
-version = '3.11.10'
+version = '3.11.11'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/cpython'
-version = '1.19.2'
+version = '1.20.0'
 
 [[order.group]]
 id = 'paketo-buildpacks/tini'
-version = '0.5.2'
+version = '0.5.3'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/python-start'
-version = '0.18.10'
+version = '0.18.11'
 
 [[order.group]]
 id = 'paketo-buildpacks/procfile'
