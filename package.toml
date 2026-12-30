@@ -2,43 +2,43 @@
 uri = 'build/buildpack.tgz'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/cpython:1.20.2'
+uri = 'docker://docker.io/paketobuildpacks/cpython:1.20.3'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/pip:0.31.1'
+uri = 'docker://docker.io/paketobuildpacks/pip:0.31.2'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/pipenv:1.36.0'
+uri = 'docker://docker.io/paketobuildpacks/pipenv:1.37.0'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/pipenv-install:0.7.57'
+uri = 'docker://docker.io/paketobuildpacks/pipenv-install:0.7.58'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/pip-install:0.7.58'
+uri = 'docker://docker.io/paketobuildpacks/pip-install:0.7.59'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/python-start:0.18.13'
+uri = 'docker://docker.io/paketobuildpacks/python-start:0.18.14'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/miniconda:0.11.55'
+uri = 'docker://docker.io/paketobuildpacks/miniconda:0.11.56'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/conda-env-update:0.8.55'
+uri = 'docker://docker.io/paketobuildpacks/conda-env-update:0.8.56'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/poetry:0.18.1'
+uri = 'docker://docker.io/paketobuildpacks/poetry:0.19.0'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/poetry-install:0.6.63'
+uri = 'docker://docker.io/paketobuildpacks/poetry-install:0.6.64'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/poetry-run:0.5.57'
+uri = 'docker://docker.io/paketobuildpacks/poetry-run:0.5.58'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/python-package-managers-install:0.35.0'
+uri = 'docker://docker.io/paketobuildpacks/python-package-managers-install:0.36.0'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/python-package-managers-run:0.6.19'
+uri = 'docker://docker.io/paketobuildpacks/python-package-managers-run:0.6.20'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/procfile:5.15.10'
@@ -53,10 +53,10 @@ uri = 'docker://docker.io/paketobuildpacks/ca-certificates:3.14.8'
 uri = 'docker://docker.io/paketobuildpacks/image-labels:4.14.9'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/watchexec:3.12.1'
+uri = 'docker://docker.io/paketobuildpacks/watchexec:3.13.0'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/tini:0.5.5'
+uri = 'docker://docker.io/paketobuildpacks/tini:0.5.6'
 
 [[targets]]
 os = 'linux'
